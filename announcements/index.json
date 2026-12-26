@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "announcements": [
+    {
+      "id": "001",
+      "revision": 1,
+      "title": "欢迎使用番外录",
+      "type": "normal",
+      "publishedAt": "2026-12-26T21:30:00+08:00",
+      "expiresAt": null,
+      "pinned": true,
+      "popup": false,
+      "enabled": true,
+      "content": "announcements/001.md",
+      "sha256": "78c1119c36c8f1b2555b8b7698918e9e2b0232858b5a2a48f19aff92ca490c30"
+    }
+  ]
+}
