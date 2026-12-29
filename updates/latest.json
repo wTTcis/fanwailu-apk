@@ -1,18 +1,20 @@
 {
   "schemaVersion": 1,
   "available": true,
-  "versionName": "1.0.4",
-  "versionCode": 6,
+  "versionName": "1.0.5",
+  "versionCode": 7,
   "minSupportedVersionCode": 1,
-  "publishedAt": "2026-12-27T14:26:14+08:00",
+  "publishedAt": "2026-12-29T23:22:10+08:00",
   "releaseNotes": [
-    "修复点击「指令台」无法切换、藏书阁部分按钮无响应的问题。底部导航的选中状态会跟随当前页面更新。",
-    "调整日夜手账配色。「莫兰迪手账」改用浅麦纸色和焦糖棕，「可可手账」改用栗棕和琥珀金。书架、阅读页和指令台同步更新，搜索框提示字更清晰。",
-    "本次提供通用正式版。建议升级前在「数据与备份」中导出完整数据。若系统提示签名冲突，请保留原应用，不要卸载或清除数据。"
+    "指令台新增「已关联 N 篇」。点篇名就能阅读，在同一条指令的篇目间翻篇，返回时回到原列表。",
+    "从指令的「更多」或书卡的「•••」菜单选择「手动关联」，可跨书架关联多篇正文。手动选择优先，解除关联保留原指令和正文。",
+    "导入、编辑和关联时自动识别标题。支持自定义起止标记、关键字和正则表达式，可调整优先级、测试规则和切换候选。手填标题和历史标题会保留。",
+    "新增新手教程和进阶教程。升级后首次进入书库会显示「本次更新」，也可从藏书阁排序旁的「•••」重看。",
+    "建议升级前在「数据与备份」中导出完整备份。如遇签名冲突，请保留原应用，不要卸载或清除数据。"
   ],
-  "downloadUrl": "https://github.com/wTTcis/fanwailu-apk/releases/download/v1.0.4-6/fanwailu-6.apk",
-  "releaseUrl": "https://github.com/wTTcis/fanwailu-apk/releases/tag/v1.0.4-6",
-  "fileSize": 4453233,
-  "sha256": "85c5f97b544cfefc1cf1ed76eda138c59abe16a4d6470a4296f7af1f11df9682",
+  "downloadUrl": "https://github.com/wTTcis/fanwailu-apk/releases/download/v1.0.5-7/fanwailu-7.apk",
+  "releaseUrl": "https://github.com/wTTcis/fanwailu-apk/releases/tag/v1.0.5-7",
+  "fileSize": 4481996,
+  "sha256": "5dc3bcb2fbe3679f256c7dfcb0e0d17b4bd905377e78fa2ed409a757b562ed44",
   "signingCertSha256": "b40d9f9335308a0ff4a63ca1a58da01e8b318e2ca992640752739c3c71731ffe"
 }
